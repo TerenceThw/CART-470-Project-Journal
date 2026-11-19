@@ -1,0 +1,12 @@
+I missed one of my journal entries before. Since then, I have been working on the sensor, trying to make it accurately detect the colour of an object.
+I have done a lot of testing with the AS7265x. I built a tool that learns to recognize colours through training. For example, I had to sense the same colour 
+more than 100 times. Then, by analyzing the data, I checked how consistent the readings were and how I could use them to tell one colour from another.
+
+After testing, I concluded that the results are very unstable. Some colours are easy for the sensor to recognize, while most pale colours are hard to detect. 
+I tested 8 different colours and sensed each one 30 times to find a stable set of readings for each tone. I then used these sets to compare against other colours,
+in order to train the sensor to recognize different colours. However, after many tests with different colours and lighting conditions, I realized that asking the
+sensor to identify each specific colour is unrealistic.
+
+Therefore, I decided to try the TCS34725 sensor and use its brightness (lightness) value to categorize colours. The project does not specifically require 
+identifying the exact colour for participants, so I believe that determining the lightness of a colour will also give a useful result. Testing will be finished
+by Friday. By then, we will decide whether to use the AS7265x or the TCS34725.
