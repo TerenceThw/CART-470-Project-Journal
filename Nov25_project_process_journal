@@ -1,0 +1,6 @@
+    This week, we continued working on both the software and hardware components of the audio sensor.
+On the coding side, we improved the accuracy of how the sensor detects different colours. We also added 
+code for the speaker to test how it reacts. While conducting these tests, a new question came up regarding the 
+3D-printed casing that will cover the sensor. Specifically, we need to decide which side of the sensor to place the speaker on,
+and whether the sensor should be fully covered, partially covered, or left completely uncovered. We will make that decision next 
+week. Finally, we soldered the different components together and successfully ran a test.
